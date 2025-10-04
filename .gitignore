@@ -1,0 +1,14 @@
+.terraform
+.terraform.lock.hcl
+
+# emacs stuff
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+venv
